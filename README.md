@@ -1,33 +1,29 @@
-# Hi there, I'm Chandrahas Mididuddi 👋
+# Hi, I'm Chandrahas Mididuddi
 
-**Senior AI/ML Engineer** based in Dallas, TX — specialising in Generative AI, LLM Evaluation, Agentic AI & RAG, and MLOps on AWS.
+**Senior AI/ML Engineer** based in Dallas, TX. I build production Generative AI
+and LLM systems — retrieval, agents, evaluation, and guardrails — mostly on AWS.
 
-## 🔭 What I'm working on
+## What I work on
 
-- **Generative AI & LLMs** — retrieval-augmented generation (RAG), agentic workflows, and LLM-powered applications
-- **LLM Evaluation** — evaluation pipelines, guardrails, and quality gates for production LLM systems
-- **Agentic AI** — multi-agent orchestration with LangGraph, human-in-the-loop patterns
-- **MLOps on AWS** — fine-tuning pipelines (LoRA/QLoRA), model serving, and deployment on AWS Bedrock & SageMaker
+- **Generative AI & LLMs** — RAG pipelines, agentic workflows, LLM-powered applications
+- **LLM evaluation** — golden datasets, LLM-as-judge scoring, regression gates for prompt and retrieval changes
+- **Agentic AI** — LangGraph state-machine agents, MCP tool calling, human-in-the-loop approval for risky actions
+- **MLOps** — SageMaker pipelines, feature stores, drift monitoring, real-time scoring
 
-## 🛠️ Tech stack
+## Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=chainlink&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0E7C61?logo=graph&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+Python · LangGraph · LangChain · AWS Bedrock · Azure OpenAI · SageMaker ·
+FastAPI · Docker · Kubernetes · Terraform · Pinecone · pgvector · PostgreSQL · Redis
 
-Python · LangChain · LangGraph · OpenAI · Anthropic · AWS Bedrock · SageMaker · Vector Databases (FAISS, Pinecone) · FastAPI · Docker · TRL/PEFT fine-tuning · MLflow
+## Highlighted projects
 
-## 📌 Highlighted projects
+- **[clinical-ai-guardian](https://github.com/chandrahas-mididuddi/clinical-ai-guardian)** — HIPAA-aware clinical AI platform: hybrid RAG, PII redaction, agentic Q&A with human review
+- **[production-agent-platform](https://github.com/chandrahas-mididuddi/production-agent-platform)** — multi-agent orchestration with LangGraph: supervisor routing, human-in-the-loop, tracing
+- **[realtime-fraud-detection-platform](https://github.com/chandrahas-mididuddi/realtime-fraud-detection-platform)** — real-time fraud scoring API with feature engineering and drift monitoring
+- **[llm-eval-harness](https://github.com/chandrahas-mididuddi/llm-eval-harness)** — offline LLM evaluation: golden datasets, LLM-as-judge scoring, run comparison
+- **[governed-mcp-agent](https://github.com/chandrahas-mididuddi/governed-mcp-agent)** — MCP agent with role-checked tools and human approval for risky writes
 
-- **[clinical-ai-guardian](https://github.com/chandrahas748812-cmyk/clinical-ai-guardian)** — HIPAA-aware clinical AI platform with hybrid RAG, PII redaction, and agentic Q&A
-- **[production-agent-platform](https://github.com/chandrahas748812-cmyk/production-agent-platform)** — Production-grade multi-agent orchestration platform with LangGraph
-- **[llm-finetuning-factory](https://github.com/chandrahas748812-cmyk/llm-finetuning-factory)** — End-to-end LLM fine-tuning pipeline with LoRA/QLoRA configs and evaluation hooks
-- **[agentic-rag-system](https://github.com/chandrahas748812-cmyk/agentic-rag-system)** — Multi-agent RAG with LangGraph: planner, hybrid retriever, verifier, and human-in-the-loop
+## Connect
 
-## 📫 Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/chandrahas-mididuddi)
-- 📍 Dallas, TX
+- LinkedIn: [linkedin.com/in/chandrahas-mididuddi](https://www.linkedin.com/in/chandrahas-mididuddi)
+- Location: Dallas, TX
